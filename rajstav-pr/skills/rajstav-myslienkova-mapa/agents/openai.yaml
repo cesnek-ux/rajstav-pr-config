@@ -1,0 +1,7 @@
+interface:
+  display_name: "PR Myšlienková mapa"
+  short_description: "Kreatívna mapa s presným obsahom"
+  default_prompt: "Vytvor kreatívnu myšlienkovú mapu Rajstavu podľa PR."
+policy:
+  allow_implicit_invocation: true
+

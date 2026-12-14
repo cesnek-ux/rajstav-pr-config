@@ -1,0 +1,8 @@
+interface:
+  display_name: "PR"
+  short_description: "Riadenie pracovných úloh Rajstavu"
+  default_prompt: "Použi PR a pokračuj podľa aktuálnej kotvy Rajstavu."
+policy:
+  allow_implicit_invocation: true
+
+
