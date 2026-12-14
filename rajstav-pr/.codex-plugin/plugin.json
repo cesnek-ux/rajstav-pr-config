@@ -16,7 +16,7 @@
     "shortDescription": "Pracovn\u00e9 jadro Rajstavu"
   },
   "name": "rajstav-pr",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Spolo\u010dn\u00e9 pracovn\u00e9 jadro Pluginu Rajstav pre smerovanie \u00faloh SRAI, kotvy a pr\u00edlohy v Notion a kreat\u00edvne my\u0161lienkov\u00e9 mapy Pod\u013ea pravidla 9c smeruje aj pr\u00e1cu so schr\u00e1nkou cesnek@rajstav.sk.",
   "author": {
     "name": "Lubos Cesnek",

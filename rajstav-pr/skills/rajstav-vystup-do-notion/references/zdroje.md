@@ -14,3 +14,5 @@
 ## Stav inventúry
 V Claude bolo 13. 11. 2026 overených 9 vlastných zapnutých skillov a ich verzie: rajstav-vystup-do-notion v1; aseo-zasah-wp v3; aseo-plan-decide v2; aseo-review v2; aseo-tech-audit v2; rajstav-sadzby-prieskum v1; web-quality-audit v1; frontend-visual-qa v2; website-mapper-lite v2. Pri Notion výstupe bol prečítaný aj zdroj; pri ostatných ôsmich overenie verzie a zapnutia nie je funkčný test. Skill máp sa v zozname vlastných skillov neobjavil; integračný postup v tomto balíku vznikol z doloženej šablóny 2.4. Plánových 10 hotových skillov nie je potvrdených. Samostatný ChatGPT doplnok rajstav-seo-webmaster má verziu 0.1.0; nie je totožný so štyrmi skillmi ASEO. Umiestnenie na D: treba overiť. Aktuálna evidencia je v kotve 1.5.
 
+## Obmedzenie Claude in Chrome (kotva 1.5, 26. 11. 2026)
+Historickú Chrome-only cestu pôvodného Notion skillu v1 nemožno v Claude Code relácii na D:\1Rajstav použiť, lebo nástroje Claude in Chrome tam chýbali. Zápis kotiev a príloh robiť cez Notion pripojenie relácie. Ak chýba aj to, nahlásiť prekážku; prehliadač nepredpokladať.

@@ -23,3 +23,11 @@ V Claude bolo 13. 11. 2026 overených 9 vlastných zapnutých skillov a ich verz
 - Kotva 2.1: https://app.notion.com/p/41b2c5163565808685a8d7ed9ffb1dbb
 - Preverenie 2.2: https://app.notion.com/p/41b2c516356580ad8d10d251a26476d9
 - Vstupné zdroje: references/register-zdrojov.json. Zmena pravidiel: references/zmeny-pravidiel.md.
+
+## Obmedzenie Claude in Chrome (kotva 1.5, 26. 11. 2026; pravidlá 9c, 10c)
+- Zdroj: kotva 1.5 Nasadenie PR, záznam „Over PR pripojenia (10c) – Claude in Chrome nedostupný priamo v relácii“: https://app.notion.com/p/4172c516356581288635f49b6db9cf83.
+- V Claude Code relácii na D:\1Rajstav neboli dostupné nástroje Claude in Chrome (navigate, find, get_page_text, tabs_context_mcp, computer a ďalšie), hoci bolo rozšírenie v Chrome zapnuté. Rozšírenie tam fungovalo ako samostatný produkt s vlastným bočným panelom, nie ako ovládací kanál relácie.
+- Dôsledok: bod 4 základných pripojení 10c (mail.webhouse.sk) a Krok 0 skillu rajstav-mail-schranka (9c) sa v takom prostredí nedajú vykonať automaticky. Rovnako nemožno automaticky overiť ciele 10c, ktoré idú cez prihlásený lokálny Chrome (wp-admin, setup.sk, icloud.com).
+- Pred Chrome krokom overiť, či relácia nástroje Claude in Chrome skutočne má (ToolSearch). Ak chýbajú, nahlásiť presnú prekážku; plný prístup nepredpokladať.
+- Náhradný postup: (a) zadanie priamo v bočnom paneli Claude in Chrome, alebo (b) majiteľ otvorí URL v bežnej karte Chrome a pošle snímku alebo popis. Výsledok označiť ako „overené cez majiteľa“, nie ako automatický Krok 0. Pri prihlasovacom formulári platí STOP podľa 9c.
+- Záznam „Claude = plný prístup“ (19. 11. 2026, Claude Cowork) platí iba pre vtedajšie prostredie. Iné Claude prostredia toto zistenie nepotvrdzuje ani nevyvracia; overiť v konkrétnej relácii.

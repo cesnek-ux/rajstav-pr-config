@@ -12,7 +12,7 @@ Verzia registra 0.1.3 (19. 11. 2026, doplnený postup pre mail schránku). Predc
 | 9 SEO | aseo-tech-audit | v2 | 9.0.1 ASEO; 9.1-2 (1c, 1e, 1j) | zaradený – beh neoverený | mesačný a cielený technický audit |
 | 1 AMOR | rajstav-vystup-do-notion | v1 (Claude) / 0.1.1 v PR | 1.5 Plugin Rajstav, kotva 1.4 E, 4c | jadro PR | kotvy a prílohy v Notion |
 | 1 AMOR | rajstav-myslienkova-mapa | 0.1.0 v PR | šablóna 2.4, kotva 1.3 | jadro PR | kreatívne myšlienkové mapy |
-| 1 AMOR | rajstav-mail-schranka | 0.1.0 v PR | [KatalogPravidiel 9c](https://app.notion.com/p/41d2c5163565815f8493d7a5a7f83a3f) | pribalený, skúška práce so schránkou v Claude 19. 11. 2026, výber v novom chate overiť po inštalácii | čítanie, koncepty s prílohami, odoslanie na pokyn a kontrola v Odoslaných |
+| 1 AMOR | rajstav-mail-schranka | 0.1.0 v PR | [KatalogPravidiel 9c](https://app.notion.com/p/41d2c5163565815f8493d7a5a7f83a3f) | pribalený, skúška práce so schránkou v Claude 19. 11. 2026, výber v novom chate overiť po inštalácii | čítanie, koncepty s prílohami, odoslanie na pokyn a kontrola v Odoslaných; bez nástrojov Claude in Chrome v relácii náhradný postup podľa references/zdroje.md (kotva 1.5, 26. 11. 2026) |
 | 4 Stavebné zákazky | rajstav-sadzby-prieskum | v1 | 4.0.1 AN – metodika 4.3, GROUP L1b, H-WEB | zaradený, 3 formálne výhrady (1.4.1) | predbežná jednotková sadzba, keď AN nemá cenu |
 | 4/5 Zákazky | zmluva-subdodavatel | 0.1.0 v PR | vzor 5.1.1 Hričov – záznam 9; kotva 1.4.1 | zaradený – vzor, test na 2. zákazke otvorený | subdodávateľská zmluva, poskytnutie kapacít § 34 ZVO |
 | 8 Web | web-quality-audit | v1 | 8.1 MasterWeb – overiť v etape 6 | evidovaný, zaradenie v etape 6 | celková kvalita webu |
@@ -58,6 +58,9 @@ Etapa 1 (rajstav-sadzby-prieskum, odovzdané podsystému 4):
 1. Názvy polí výstupu overiť voči an_contract.py po GROUP O1 (rate→other_rate, rate_source→source).
 2. Firemný cenník: `_claude_staging/RAJSTAV_CENNIK/` v skille vs. owner_rate_store v AN – zjednotiť.
 3. Chýba riadok verzie, Master zdroj a Krok 0 podľa štandardu – doplniť pri najbližšej úprave.
+
+Pripojenia cez Chrome (9c, 10c, kotva 1.5, 26. 11. 2026):
+- rajstav-mail-schranka a ciele 10c cez prihlásený lokálny Chrome predpokladajú priame nástroje Claude in Chrome. V Claude Code relácii na D:\1Rajstav chýbali; overenie schránky prebehlo náhradne cez majiteľa. Či fungujú v inom Claude prostredí, zostáva neoverené. Postup je v references/zdroje.md.
 
 ## Dostupnosť v konkrétnom prostredí
 V balíku PR sú jadro, Notion, mapa, zmluva-subdodavatel a rajstav-mail-schranka. ASEO, webové skilly, sadzby a agenti sú externé súčasti. Záznam v tabuľke nie je dôkazom ich dostupnosti v každom chate. Pri chýbajúcej súčasti dokončiť dostupnú prípravu a oznámiť konkrétnu medzeru. V ChatGPT možno podľa zadania použiť dostupný samostatný postup rajstav-seo-webmaster; nie je totožný so štyrmi skillmi ASEO.
