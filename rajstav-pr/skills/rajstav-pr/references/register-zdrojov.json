@@ -1,0 +1,87 @@
+{
+  "version": "0.1.0",
+  "verified_on": "2026-11-17",
+  "common": [
+    {
+      "id": "work_rules",
+      "url": "https://app.notion.com/p/4172c5163565813cb8e4c0f74f8d02c1",
+      "role": "confirmed_rules",
+      "sections": [
+        "E",
+        "G"
+      ]
+    },
+    {
+      "id": "deployment",
+      "url": "https://app.notion.com/p/4172c516356581288635f49b6db9cf83",
+      "role": "deployment_evidence"
+    },
+    {
+      "id": "architecture",
+      "url": "https://app.notion.com/p/41b2c516356580e2bc79e337a9dc94ab",
+      "role": "requirements"
+    },
+    {
+      "id": "operating_requirements",
+      "url": "https://app.notion.com/p/41b2c5163565808685a8d7ed9ffb1dbb",
+      "role": "requirements"
+    },
+    {
+      "id": "acceptance",
+      "url": "https://app.notion.com/p/41b2c516356580ad8d10d251a26476d9",
+      "role": "acceptance_evidence"
+    }
+  ],
+  "subsystems": {
+    "4": {
+      "master": "https://app.notion.com/p/3da2c516356580c596d4e174fdc226e1",
+      "sources": [
+        {
+          "url": "collection://9772c516-3565-82d2-88aa-87c033c99f7b",
+          "role": "master_documents"
+        },
+        {
+          "url": "collection://d0e2c516-3565-8315-9519-07682d6fa5be",
+          "role": "AN_methodology_and_state"
+        },
+        {
+          "url": "collection://22e2c516-3565-824f-ab00-87adc51ac7c9",
+          "role": "AV_methodology_and_state"
+        },
+        {
+          "url": "https://app.notion.com/p/41a2c5163565813d8aabf25aa0990c1e",
+          "role": "pilot_evidence"
+        }
+      ],
+      "catalogue_status": "separate_catalogue_not_found_use_verified_methodology",
+      "discovery_required": false
+    },
+    "9": {
+      "master": "https://app.notion.com/p/3a72c516356580cbbf7bddaec93fb9c3",
+      "sources": [
+        {
+          "url": "collection://1fa2c516-3565-837b-a1ac-877e14163a8d",
+          "role": "rules_catalogue"
+        },
+        {
+          "url": "collection://18c2c516-3565-82df-aeb9-874d53e00d3e",
+          "role": "ASEO_methodology_and_state"
+        }
+      ],
+      "discovery_required": false
+    }
+  },
+  "unresolved_subsystems": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "discovery_policy": "Find and fetch actual sources for the relevant activity. Unresolved means not fully inventoried, not absent. Never invent URLs."
+}

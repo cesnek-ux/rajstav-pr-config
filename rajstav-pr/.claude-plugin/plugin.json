@@ -1,0 +1,9 @@
+{
+  "name": "rajstav-pr",
+  "displayName": "PR",
+  "version": "0.1.11",
+  "description": "Spoločné pracovné jadro Pluginu Rajstav pre smerovanie úloh SRAI, kotvy a prílohy v Notion a kreatívne myšlienkové mapy Podľa pravidla 9c smeruje aj prácu so schránkou cesnek@rajstav.sk.",
+  "author": {
+    "name": "Lubos Cesnek"
+  }
+}

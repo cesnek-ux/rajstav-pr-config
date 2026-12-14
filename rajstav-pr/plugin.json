@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "cesnek@rajstav.sk",
+    "name": "Lubos Cesnek"
+  },
+  "description": "Spoločné pracovné jadro Pluginu Rajstav pre smerovanie úloh SRAI, kotvy a prílohy v Notion a kreatívne myšlienkové mapy Podľa pravidla 9c smeruje aj prácu so schránkou cesnek@rajstav.sk.",
+  "extensions": {
+    "com.openai": {
+      "apps": "./.app.json",
+      "interface": {
+        "capabilities": [],
+        "category": "Business & Operations",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Použi PR a obnov aktuálnu kotvu Rajstavu.",
+          "Ulož tento výsledok do správnej kotvy v Notion.",
+          "Vytvor kreatívnu myšlienkovú mapu podľa pravidiel PR."
+        ],
+        "developerName": "Lubos Cesnek",
+        "displayName": "PR",
+        "logo": "./assets/icon.svg",
+        "longDescription": "Prvá integračná verzia PR obsahuje smerovanie úloh, zápis kotiev a príloh do Notion a tvorbu kreatívnych myšlienkových máp. Nadväzuje na pravidlá AMOR a šesť odpovedí majiteľa z 13. 11. 2026. Používa pripojené aplikácie Notion a Google Drive. Dostupnosť disku a agentov AT/AN/AV overuje osobitne; neobsahuje ich nový spúšťací server.",
+        "shortDescription": "Pracovné jadro Rajstavu"
+      }
+    }
+  },
+  "name": "rajstav-pr",
+  "version": "0.1.11"
+}

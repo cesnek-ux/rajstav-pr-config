@@ -1,0 +1,7 @@
+interface:
+  display_name: "PR Zápis do Notion"
+  short_description: "Kotvy a prílohy podľa pravidiel"
+  default_prompt: "Ulož výsledok do správnej kotvy Notion podľa PR."
+policy:
+  allow_implicit_invocation: true
+
